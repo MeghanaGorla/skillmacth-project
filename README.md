@@ -1,1 +1,1 @@
-https://skillmatchmeghana.lovable.ap
+https://skillmatchmeghana.lovable.app
